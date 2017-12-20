@@ -1,1 +1,0 @@
-Un petit scripte jQuery permettant de créer simplement des popup modals.
